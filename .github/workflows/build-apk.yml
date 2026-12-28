@@ -36,11 +36,13 @@ jobs:
       - name: Sincronizza Android
         run: npx cap sync android
 
-      - name: Compila APK
+      - name: Installa Gradle
         run: |
-          cd android
-          chmod +x gradlew
-          ./gradlew assembleDebug
+          curl -L https://services.gradle.org/distributions/gradle-9.8.2-bin.zip -o /tmp/gradle.zip
+          unzip -q /tmp/gradle.zip -d /tmp
+
+      - name: Compila APK
+        run: /tmp/gradle-9.8.2/bin/gradle -p android assembleDebug
 
       - name: Salva APK
         uses: actions/upload-artifact@v4
