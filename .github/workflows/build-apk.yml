@@ -8,6 +8,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
 
+    defaults:
+      run:
+        working-directory: vitejs-vite-dqbzouca (4)
+
     steps:
       - name: Scarica progetto
         uses: actions/checkout@v4
@@ -42,4 +46,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: WorkAssistant-APK
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path: vitejs-vite-dqbzouca (4)/android/app/build/outputs/apk/debug/app-debug.apk
