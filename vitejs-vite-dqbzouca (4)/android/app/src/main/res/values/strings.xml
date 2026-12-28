@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">WorkAssistant</string>
+    <string name="title_activity_main">WorkAssistant</string>
+    <string name="package_name">com.giacomo.workassistant</string>
+    <string name="custom_url_scheme">com.giacomo.workassistant</string>
+</resources>
